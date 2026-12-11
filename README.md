@@ -64,5 +64,132 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TexasTaxAPI is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://texastaxapi.com
+TexasTaxAPI provides a free, no‑sign‑up service to look up Texas property tax information by address. It returns every taxing unit listed by the county, including Municipal Utility Districts (MUDs) and Emergency Services Districts (ESDs), with associated rates, tax year, and source data. The platform aggregates official county data to help developers and users quickly access property tax details for any Texas location.
+
+**Areas:** Company · Tax · Property · API · Texas
+
+## TexasTaxAPI on APIs.io
+
+Everything profiled for TexasTaxAPI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/texastaxapi-com/](https://apis.io/providers/texastaxapi-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [TexasTaxAPI Counties API](https://apis.io/apis/texastaxapi-com/texastaxapi-com-counties-api/) — The free county read from the catalog.
+- [TexasTaxAPI Lookup API](https://apis.io/apis/texastaxapi-com/texastaxapi-com-lookup-api/) — The billable lookup, by address or by parcel id.
+- [TexasTaxAPI Meta API](https://apis.io/apis/texastaxapi-com/texastaxapi-com-meta-api/) — This API's own description: the OpenAPI document.
+- [TexasTaxAPI Parcels API](https://apis.io/apis/texastaxapi-com/texastaxapi-com-parcels-api/) — The owner-name search, billed per page with candidates.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [TexasTaxAPI Agentic Access](https://apis.io/agentic-access/texastaxapi-com/texastaxapi-com-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [CountyResponse](https://apis.io/schemas/texastaxapi-com/texastaxapi-com-county-response/)
+- [LookupResponse](https://apis.io/schemas/texastaxapi-com/texastaxapi-com-lookup-response/)
+- [OpenApiDocument](https://apis.io/schemas/texastaxapi-com/texastaxapi-com-open-api-document/)
+- [OwnerPage](https://apis.io/schemas/texastaxapi-com/texastaxapi-com-owner-page/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Texastaxapi Com Context](https://apis.io/jsonld/texastaxapi-com/texastaxapi-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [TexasTaxAPI API Rules](https://apis.io/rules/texastaxapi-com/texastaxapi-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TexasTaxAPI Authentication](https://apis.io/security/texastaxapi-com/texastaxapi-com-authentication/)
+- [TexasTaxAPI Domain Security](https://apis.io/security/texastaxapi-com/texastaxapi-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [TexasTaxAPI Plans Pricing](https://apis.io/plans/texastaxapi-com/texastaxapi-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://texastaxapi.com)
+- [Documentation](https://texastaxapi.com/docs)
+- [Getting started](https://texastaxapi.com/docs/quickstart)
+- [API reference](https://api.texastaxapi.com/v1/openapi.json)
+- [Pricing](https://texastaxapi.com/pricing)
+- [Support](https://texastaxapi.com/account/login)
+- [Changelog](https://texastaxapi.com/docs/changelog)
+- [Blog](https://texastaxapi.com/blog)
+- [Terms of service](https://texastaxapi.com/terms)
+- [Privacy policy](https://texastaxapi.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 57.8** — strong · rubric 0.27.0 · scored 2026-12-11
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 54.0 |
+| Access clarity | 60.0 |
+
+**Agent readiness 58.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/texastaxapi-com/](https://apis.io/providers/texastaxapi-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TexasTaxAPI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/texastaxapi-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
